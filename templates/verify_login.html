@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<section class="card verify"><small>ONE MORE STEP</small><h2>Check your email</h2><p>We sent a sign-in code to {{user.email}}.</p><form method="post"><label>6-digit email code<input name="code" inputmode="numeric" maxlength="6" required></label><button class="primary">Verify sign in →</button></form></section>{% endblock %}

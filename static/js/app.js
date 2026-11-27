@@ -1,0 +1,1 @@
+document.querySelectorAll('input[type=file]').forEach(x=>x.addEventListener('change',()=>{if(x.files[0]&&x.files[0].size>12*1024*1024){alert('Maximum file size is 12 MB');x.value='';}}));
