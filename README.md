@@ -153,3 +153,21 @@ GitHub: https://github.com/klaus120625
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
+
+
+## Application Screenshots
+
+### Login Page
+![Login](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Image Classification
+![Classification](screenshots/classification.png)
+
+### Object Detection
+![Object Detection](screenshots/object-detection.png)
+
+### Analysis History
+![Analysis History](screenshots/history.png)
